@@ -3,6 +3,7 @@
 > Covers only what was discussed so far in Day 2. More will be added as the session continues.
 > Every example below comes from the tutor's sample file (`session1.sql`), each with a short explanation of the query.
 > In the sample file, `--` and `#` start a comment (a note that SQL ignores).
+> Link to the recording - https://drive.google.com/file/d/1HfUH88Cmg8f7jBuehwWGNfJml5TAE2Ub/view?usp=drive_link
 
 ---
 
